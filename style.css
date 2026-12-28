@@ -179,10 +179,52 @@ a {
     margin-right: 0.5rem;
 }
 
+
 @media (max-width: 1000px) {
-    .hide {
-        display: none;
-    }
+  .hide {
+    display: none;
+  }
+}
+
+/* Mobile Fixes (Phones) */
+@media (max-width: 768px) {
+  /* Hide the left sidebar so cards get full width */
+  .sidebar {
+    display: none;
+  }
+
+  /* Make the main area fill the screen */
+  .main-content {
+    width: 100%;
+    padding: 0 0.75rem;
+  }
+
+  /* Center cards and reduce outer margin so 2 fit per row */
+  .cards-container {
+    justify-content: center;
+  }
+
+  .card {
+    width: 42%;
+    margin: 0.5rem;
+  }
+
+  /* Simplify the bottom music player */
+  .controls {
+    display: none; /* hides volume, queue, lyrics icons */
+  }
+
+  .playback-bar {
+    display: none; /* hides progress bar */
+  }
+
+  .album {
+    width: 60%;
+  }
+
+  .player {
+    width: 40%;
+  }
 }
 
 .card {
@@ -350,3 +392,5 @@ h2 {
  .Right-controls i:hover{
     opacity: 1;
  }
+
+ 
